@@ -4,9 +4,9 @@ Welcome to the CoinBot wiki!
 암호화폐 자동 매매를 위한 트레이딩 봇 프로젝트입니다.
 
 # 2. 배포 환경
-* 서비스 URL: http://run.blu2print.site:8081/market/chart
+* 서비스 URL: http://run.blu2print.site:8081/market/chart (코인 자동 매매),<br>
+&nbsp; &emsp; &emsp; &emsp; &emsp; http://run.blu2print.site:8081/running/home (러닝 크루 아카이브)
 * 인프라: AWS EC2, Elastic Load Balancer, Route 53
-* 보안: SSL 인증서 적용
 
 # 3. 시스템 아키텍처
 ## 3-1. 서비스 구성
@@ -31,7 +31,7 @@ Welcome to the CoinBot wiki!
 
 **트래픽 관리**:
 * AWS ELB를 통한 로드 밸런싱
-* Route 53을 활용한 도메인 관리 및 SSL 보안
+* Route 53을 활용한 도메인 관리
 
 ## 3-3. 인프라 최적화 이력
 초기에는 개별 EC2 인스턴스로 운영되었으나, 비용 효율성을 위해 현재의 통합 아키텍처로 마이그레이션되었습니다.
