@@ -15,6 +15,11 @@
       1) 다른 주문 때문에 직전 주문 계산 안 됨(현재 판단은 BTC만). 
       2) 가격 계산 오류 (분모 확인 필요)
 ![image](https://github.com/user-attachments/assets/8d55cf69-f711-4b1a-a38c-eca3d7d1e0d8) ![image](https://github.com/user-attachments/assets/59458159-f163-4d9d-8ffd-900a93beb9eb)
+* 2025-02-01
+   * 화면 수정
+   1) 매수, 매도 횟수, 손익 표시
+   2) 그래프 수정 (보조지표 통합)
+![image](https://github.com/user-attachments/assets/d0227faf-c169-47c1-9bdb-c61e470cc7e0)
 
 
  
